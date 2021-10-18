@@ -1,6 +1,6 @@
 Here you will find instructions, and in-depth descriptions of how exTREEmaTIME works. 
 
-Short Instructions
+Short Instructions (https://github.com/TomCarr/exTREEmaTIME/wiki/Short-Instructions)
 
 Long Instructions
 
