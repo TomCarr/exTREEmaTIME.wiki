@@ -2,7 +2,7 @@ Here you will find instructions, and in-depth descriptions of how exTREEmaTIME w
 
 [Short Instructions](https://github.com/TomCarr/exTREEmaTIME/wiki/Short-Instructions)
 
-Long Instructions
+[Long Instructions](https://github.com/TomCarr/exTREEmaTIME/wiki/Long-Instructions)
 
 Overview of how exTREEmaTIME analyses work
 
