@@ -10,8 +10,8 @@ The method takes all sister pairs of terminal branches from the input phylogeny.
 \
 _r<sub>maxdiff</sub> = maxdiff∗unit∗(μ(n<sub>roottip</sub>)/rootage<sub>min</sub>)_\
 \
-where maxdiff is the largest proportional increase in r among the sister pairs of terminal branches in the input phylogeny, unit is the value that increases linearly from 1 until the full exTREEmaTIME analysis can reach completion, _μ_(_n_<sub>_roottip_</sub>) is the mean root to tip branch length (in units of _n_) across the entire input phylogeny, and _rootage_<sub>_min_</sub> is the minimum possible root age. Note that _μ_(_n_<sub>_roottip_</sub>)/_rootage_<sub>_min_</sub> is equivalent to _n/t_, with the value for _t_(_rootage_<sub>_min_</sub>) being the smallest possible value. max and unit then scale 𝜇(𝑛<sub>𝑟𝑜ot𝑡𝑖𝑝</sub>)/𝑟𝑜𝑜𝑡𝑎𝑔𝑒<sub>𝑚𝑖𝑛</sub> according to the degree of variation in _r_ observed in the input phylogeny (_max_) and the degree of variation in _r_ required for the analysis to reach completion (_unit_). _r_<sub>_min_</sub> is then calculated with equation 2\
+where maxdiff is the largest proportional increase in _r_ among the sister pairs of terminal branches in the input phylogeny, unit is the value that increases linearly from 1 until the full exTREEmaTIME analysis can reach completion, _μ(n<sub>roottip</sub>)_ is the mean root to tip branch length (in units of _n_) across the entire input phylogeny, and _rootage<sub>min</sub>_ is the minimum possible root age. Note that _μ(n<sub>roottip</sub>)/rootage<sub>min</sub>_ is equivalent to _n/t_, with the value for _t(rootage<sub>min</sub>)_ being the smallest possible value. _max_ and _unit_ then scale _μ(n<sub>roottip</sub>)/rootage<sub>min</sub>_ according to the degree of variation in _r_ observed in the input phylogeny (_max_) and the degree of variation in _r_ required for the analysis to reach completion (_unit_). _r<sub>min</sub>_ is then calculated with equation 2\
 \
-_r_<sub>_min_</sub> = (_μ_(_n_<sub>_roottip_</sub>)/_rootage_<sub>_max_</sub>)/_maxdiff_ ∗ _unit_
+_r<sub>min</sub> = (μ(n<sub>roottip</sub>)/rootage<sub>max</sub>)/maxdiff ∗ unit_
 \
-where _rootage_<sub>_max_</sub> is the oldest possible root age.
+where _rootage<sub>max</sub>_ is the oldest possible root age.
