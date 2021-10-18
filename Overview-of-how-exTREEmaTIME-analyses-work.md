@@ -1,4 +1,4 @@
-Here, we provide a general overview of how ana analysis in exTREEmaTIME proceeds, and outlined several further methodological points (accounting for uncertainty in the input tree, accounting for uncertainty in the placement of fossil calibrations, accounting for stochasticity in the substitution process)
+Here, we provide a general overview of how ana analysis in exTREEmaTIME proceeds, and outline several further methodological points (accounting for uncertainty in the input tree, accounting for uncertainty in the placement of fossil calibrations, accounting for stochasticity in the substitution process)
 
 ## General Overview
 
