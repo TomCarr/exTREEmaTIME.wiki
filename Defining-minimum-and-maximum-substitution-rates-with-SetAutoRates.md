@@ -12,6 +12,6 @@ _r<sub>maxdiff</sub> = maxdiff∗unit∗(μ(n<sub>roottip</sub>)/rootage<sub>min
 \
 where maxdiff is the largest proportional increase in _r_ among the sister pairs of terminal branches in the input phylogeny, unit is the value that increases linearly from 1 until the full exTREEmaTIME analysis can reach completion, _μ(n<sub>roottip</sub>)_ is the mean root to tip branch length (in units of _n_) across the entire input phylogeny, and _rootage<sub>min</sub>_ is the minimum possible root age. Note that _μ(n<sub>roottip</sub>)/rootage<sub>min</sub>_ is equivalent to _n/t_, with the value for _t(rootage<sub>min</sub>)_ being the smallest possible value. _max_ and _unit_ then scale _μ(n<sub>roottip</sub>)/rootage<sub>min</sub>_ according to the degree of variation in _r_ observed in the input phylogeny (_max_) and the degree of variation in _r_ required for the analysis to reach completion (_unit_). _r<sub>min</sub>_ is then calculated with equation 2\
 \
-_r<sub>min</sub> = (μ(n<sub>roottip</sub>)/rootage<sub>max</sub>)/maxdiff ∗ unit_
+_r<sub>min</sub> = (μ(n<sub>roottip</sub>)/rootage<sub>max</sub>)/maxdiff ∗ unit_\
 \
 where _rootage<sub>max</sub>_ is the oldest possible root age.
