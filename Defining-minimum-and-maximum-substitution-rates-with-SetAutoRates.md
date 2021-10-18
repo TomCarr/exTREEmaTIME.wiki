@@ -1,12 +1,10 @@
-SetAutoRates
-
 SetAutoRates has two different versions. Both of these should be used cautiously and they only act as a guide to defining minimum and maximum substitution rates to incorporate into the analysis. Broadly, version “1” defines rates based on the differences in the root-to-tip distance in the input tree. Version “2” defines rates based on differences between the lengths of sister pairs of terminal branches. Below we summarise how each version works in more detail. 
 
-Version 1
+# Version 1
 
 A value for the minimum substitution rate is calculated by dividing the minimum root to tip length in the input tree (which is in units of n) by the midpoint between the minimum and maximum constraint at the root node. A value for the maximum substitution rate is calculated by dividing the maximum root to tip length in the input tree (which is in units of n) by the midpoint between the minimum and maximum constraint at the root node. If the analysis can reach completion with these two values, these values are retained. Otherwise, the minimum value is divided by the subsequent value for “unit”, and the maximum value multiplied by the subsequent value for “unit” such that there is a larger range between the substitution rates. 
 
-Version 2
+# Version 2
 
 The method takes all sister pairs of terminal branches from the input phylogeny. The branches in each pair have a known sampling time and both originated at the same time in the past. Therefore, the magnitude of variation in substitution rates between the sister branches can be calculated. The method selects the sister pair of branches with the largest difference in substitution rates, with this pair being used as a basis for estimating rmax (the maximum possible substitution rate) and rmin (the minimum possible substitution rate). rmax is then calculated with equation 1: 
 (1) 𝑟𝑚𝑎𝑥 = 𝑚𝑎𝑥∗𝑢𝑛𝑖𝑡∗(𝜇(𝑛𝑟𝑜𝑜𝑡𝑡𝑖𝑝)/𝑟𝑜𝑜𝑡𝑎𝑔𝑒𝑚𝑖𝑛) 
