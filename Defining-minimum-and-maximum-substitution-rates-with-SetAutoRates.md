@@ -1,4 +1,4 @@
-SetAutoRates has two different versions. Both of these should be used cautiously and they only act as a guide to defining minimum and maximum substitution rates to incorporate into the analysis. Broadly, version “1” defines rates based on the differences in the root-to-tip distance in the input tree. Version “2” defines rates based on differences between the lengths of sister pairs of terminal branches. Below we summarise how each version works in more detail. 
+SetAutoRates has two different versions. Both of these should be used cautiously and they only act as a guide to defining minimum and maximum substitution rates to incorporate into the analysis. Broadly, Version 1 defines rates based on the differences in the root-to-tip distance in the input tree. Version 2 defines rates based on differences between the lengths of sister pairs of terminal branches. Below we summarise how each version works in more detail. 
 
 ### Version 1
 
