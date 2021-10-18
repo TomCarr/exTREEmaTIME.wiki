@@ -1,5 +1,5 @@
 exTREEmaTIME is run in R, therefore knowledge of basic R commands is useful. 
 
-It requires the r packages phangorn, phytools, devtools, and TreePar. 
+It requires the R packages phangorn, phytools, devtools, and TreePar, so make sure these are installed. 
 
-Then install with the following command: install_github("TomCarr/exTREEmaTIME") 
+Then install exTREEmaTIME with the following command: install_github("TomCarr/exTREEmaTIME") 
