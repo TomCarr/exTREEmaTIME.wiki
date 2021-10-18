@@ -1,5 +1,18 @@
-Summarised below are the functions for performing an exTREEmaTIME analysis.
+Summarised below is the function for performing an exTREEmaTIME analysis.
 
+## Function for performing core divergence time analyses
+
+exTREEmaTIMEmain(tree,\
+auto_rates,\
+auto_rates_type,\
+max_rate_unit,\
+min_rate_unit,\
+rmax,\
+rmin,\
+noise_level,\
+root_max,\
+root_min,\
+n_max_constraints,\
 max_constraints_clade,\
 max_constraints_ages,\
 n_min_constraints,\
