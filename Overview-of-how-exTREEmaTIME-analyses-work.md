@@ -12,4 +12,4 @@ A point may also be reached where both items selected from pool are clades with 
 ### Estimating a maximum age tree
 Estimation of maximum divergence times follows the same basic rationale. However, in this case, _n_ is divided by _r<sub>min</sub>, which results in the maximum possible duration for a branch. Further, for the divergence time between items, the item that extends less far into the past is used as the divergence time, and the item that extends further into the past is shortened to accommodate this (see below for more information on how branches are shortened).
 
-![](https://github.com/TomCarr/exTREEmaTIME/blob/main/examples/summary_resized.png&s=200)
+![](https://github.com/TomCarr/exTREEmaTIME/blob/main/examples/summary_resized.png width="400" height="790")
