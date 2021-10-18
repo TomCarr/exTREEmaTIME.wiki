@@ -14,5 +14,5 @@ Estimation of maximum divergence times follows the same basic rationale. However
 
 ![](https://github.com/TomCarr/exTREEmaTIME/blob/main/examples/summary_resized.png)
 
-<img src="https://github.com/TomCarr/exTREEmaTIME/blob/main/examples/summary_resized.png" width="500" height="500">
+<img src="https://github.com/TomCarr/exTREEmaTIME/blob/main/examples/summary_resized.png" width="50%" height="50%">
 
