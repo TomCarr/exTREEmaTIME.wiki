@@ -1,5 +1,3 @@
-Summarised below is the function for performing an exTREEmaTIME analysis.
-
 ## Function for performing core divergence time analyses
 
 exTREEmaTIMEmain(tree,\
