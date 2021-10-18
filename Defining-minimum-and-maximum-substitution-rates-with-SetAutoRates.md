@@ -6,7 +6,7 @@ A value for the minimum substitution rate is calculated by dividing the minimum 
 
 ### Version 2
 
-The method takes all sister pairs of terminal branches from the input phylogeny. The branches in each pair have a known sampling time and both originated at the same time in the past. Therefore, the magnitude of variation in substitution rates between the sister branches can be calculated. The method selects the sister pair of branches with the largest difference in substitution rates, with this pair being used as a basis for estimating rmax (the maximum possible substitution rate) and rmin (the minimum possible substitution rate). rmax is then calculated with equation 1:\
+The method takes all sister pairs of terminal branches from the input phylogeny. The branches in each pair have a known sampling time and both originated at the same time in the past. Therefore, the magnitude of variation in substitution rates between the sister branches can be calculated. The method selects the sister pair of branches with the largest difference in substitution rates, with this pair being used as a basis for estimating _r<sub>max</sub>_ (the maximum possible substitution rate) and _r<sub>min</sub>_ (the minimum possible substitution rate). rmax is then calculated with equation 1:\
 \
 _r<sub>maxdiff</sub> = maxdiff∗unit∗(μ(n<sub>roottip</sub>)/rootage<sub>min</sub>)_\
 \
