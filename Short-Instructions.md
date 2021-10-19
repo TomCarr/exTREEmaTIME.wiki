@@ -29,31 +29,31 @@ output_directory)
 
 **auto_rates:** 1 or 0. 1 will use [SetAutoRates](https://github.com/TomCarr/exTREEmaTIME/wiki/Defining-minimum-and-maximum-substitution-rates-with-SetAutoRates) to define rmax and rmin, 0 will not.
 
-**auto_rates_type:** 1 or 2. Specifies the equation to use with SetAutoRates. 1 is based on variance of root to tip distance (equation 2 in Carruthers and Scotland (2021), 2 is based on variance in length of terminal sister branches (equation 1 in Carruthers and Scotland (2021)).
+**auto_rates_type:** 1 or 2. Specifies the version of [SetAutoRates](https://github.com/TomCarr/exTREEmaTIME/wiki/Defining-minimum-and-maximum-substitution-rates-with-SetAutoRates) that will be used.
 
-**max_rate_unit:** numeric vector with which to scale calculations of rmax in SetAutoRates (Carruthers and Scotland 2021). Analysis will work from smallest to highest value until divergence time estimation can reach completion. A higher max_rate_unit means a higher rmax is calculated by SetAutoRates.   
+**max_rate_unit:** numeric vector with which to scale calculations of rmax in [SetAutoRates](https://github.com/TomCarr/exTREEmaTIME/wiki/Defining-minimum-and-maximum-substitution-rates-with-SetAutoRates).
 
-**min_rate_unit:** numeric vector with which to scale calculations of rmin in SetAutoRates (Carruthers and Scotland 2021). Analysis will work from smallest to highest value until divergence time estimation can reach completion. A higher min_rate_unit means a lower rmin is calculated by SetAutoRates.   
+**min_rate_unit:** numeric vector with which to scale calculations of rmin in [SetAutoRates](https://github.com/TomCarr/exTREEmaTIME/wiki/Defining-minimum-and-maximum-substitution-rates-with-SetAutoRates).   
 
 **rmax:** specified value for the maximum substitution rate. This value will be used if auto_rates is set to 0. Set this parameter to 0 if auto_rates is set to 1. 
 
 **rmin:** specified value for the minimum substitution rate. This value will be used if auto_rates is set to 0. Set this parameter to 0 if auto_rates is set to 1.
 
-**noise_level:** branch length in input tree below which violations of rmax and rmin are tolerated. Required to account for stochasticity in substitution process, and to prevent very short branches having an excessive impact on age estimates
+**noise_level:** branch length in input tree below which violations of rmax and rmin are tolerated. Required to account for stochasticity in substitution process, and to prevent very short branches having an excessive impact on the analysis
 
-**n_max_constraints:** the number of maximum age constraints specified as a numeric vector. Several configurations for fossil calibrations can be inputted into an analysis, with each value in this vector specifying the number of maximum constraints in each configuration. 
+**n_max_constraints:** the number of maximum age constraints specified as a numeric vector. Several calibration strategies can be inputted into an analysis, with each value in this vector specifying the number of maximum constraints in each strategy. 
 
-**max_constraints_clade:** lists containing the taxa for which the most recent common ancestor defines each clade with a maximum age constraint
+**max_constraints_clade:** nested lists for each calibration strategy containing the tips that define each node with a maximum constraint
 
-**max_constraints_age:** list containing the ages of maximum constraints, in same order as max_constraints_clade 
+**max_constraints_age:** nested lists for each calibration strategy containing the age of each maximum constraint 
 
-**n_min_constraints:** the number of minimum age constraints specified as a numeric vector. Several configurations for fossil calibrations can be inputted into an analysis, with each value in this vector specifying the number of minimum constraints in each configuration. 
+**n_min_constraints:** equivalent to _n_max_constraints_, but refers to minimum constraints   
 
-**min_constraints_clade:** lists containing the taxa for which the most recent common ancestor defines each clade with a minimum age constraint
+**min_constraints_clade:** equivalent to _max_constraints_clade_, but refers to minimum constraints
 
-**min_constraints_age:** list containing the ages of minimum constraints, in same order as min_constraints_clade 
+**min_constraints_age:** equivalent to _max_constraints_age_, but refers to minimum constraints 
 
-**calibration_implementation_precision:** numeric value defining the percision with which temporal calibrations are implemented. Smaller values are more precise, but will cause the analysis to run somewhat more slowly. 
+**calibration_implementation_precision:** numeric value defining the percision with which temporal calibrations are implemented. Smaller values are more precise but slower
 
 **tip:** a vector of tip labels in the input tree. 
 
