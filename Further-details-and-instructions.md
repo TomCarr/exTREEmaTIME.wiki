@@ -1,4 +1,4 @@
-Here you will find instructions and in-depth descriptions of how exTREEmaTIME works. 
+Here, you will find instructions and in-depth descriptions of how exTREEmaTIME works. 
 
 [Installation](https://github.com/TomCarr/exTREEmaTIME/wiki/Installation)\
 [Short Instructions](https://github.com/TomCarr/exTREEmaTIME/wiki/Short-Instructions)\
