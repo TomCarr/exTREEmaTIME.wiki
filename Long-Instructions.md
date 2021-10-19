@@ -1,4 +1,4 @@
-1) Load exTREEmaTIME from your library in R
+1) Load exTREEmaTIME from your library in R.
 2) All exTREEmaTIME analyses require a series of inputs. These are best written to a file. For the seed plant example, this file is called [input.txt](https://github.com/TomCarr/exTREEmaTIME/blob/main/examples/all_fossils/input.txt). Open this file.
 3) We will now go through the different inputs that are summarised in this file.
      * First, we need to specify the input phylogeny. In this example, this phylogeny is called [input_tree.tre](https://github.com/TomCarr/exTREEmaTIME/blob/main/examples/all_fossils/input_tree.tre). Note that this phylogeny must have molecular branch lengths – that is, they represent the number of substitutions that have occurred on each branch. Also note that the input tree is specified as an element of a list in R. This makes it possible to specify multiple input trees. For example, bootstrap replicates, or samples from a posterior distribution.
