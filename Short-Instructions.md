@@ -27,7 +27,7 @@ output_directory)
 
 **tree:** input phylogenies with molecular branch lengths. A list of phylo objects. Can be a single tree, or many trees (eg. bootstrap replicates)
 
-**auto_rates:** 1 or 0. 1 will use SetAutoRates to define rmax and rmin, 0 will not.
+**auto_rates:** 1 or 0. 1 will use [SetAutoRates](github.com/TomCarr/exTREEmaTIME/wiki/SetAutoRates) to define rmax and rmin, 0 will not.
 
 **auto_rates_type:** 1 or 2. Specifies the equation to use with SetAutoRates. 1 is based on variance of root to tip distance (equation 2 in Carruthers and Scotland (2021), 2 is based on variance in length of terminal sister branches (equation 1 in Carruthers and Scotland (2021)).
 
