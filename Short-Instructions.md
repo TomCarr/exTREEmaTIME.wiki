@@ -16,7 +16,7 @@ max_constraints_ages,\
 n_min_constraints,\
 min_constraints_clade,\
 min_constraints_ages,\
-calibration_implementation_precision _removed in version 1_,\
+calibration_implementation_precision _(removed in version 1)_,\
 tip,\
 sample_time,\
 output_directory)
