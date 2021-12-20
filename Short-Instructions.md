@@ -16,7 +16,7 @@ max_constraints_ages,\
 n_min_constraints,\
 min_constraints_clade,\
 min_constraints_ages,\
-calibration_implementation_precision,\
+calibration_implementation_precision _removed in version 1_,\
 tip,\
 sample_time,\
 output_directory)
@@ -53,7 +53,7 @@ output_directory)
 
 **min_constraints_age:** equivalent to _max_constraints_age_, but refers to minimum constraints 
 
-**calibration_implementation_precision:** numeric value defining the percision with which temporal calibrations are implemented. Smaller values are more precise but slower
+**calibration_implementation_precision _(removed in version 1)_:** numeric value defining the percision with which temporal calibrations are implemented. Smaller values are more precise but slower
 
 **tip:** a vector of tip labels in the input tree. 
 
